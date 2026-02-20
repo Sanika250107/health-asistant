@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Health Assistant</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>AI Health Assistant</h1>
+    <p>Smart Health Guidance System</p>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h2>Enter Your Symptoms</h2>
+        <textarea id="symptoms" placeholder="Example: fever, cough"></textarea>
+        <button onclick="checkSymptoms()">Get Health Suggestion</button>
+        <button onclick="findHospitals()">📍 Find Nearby Hospitals</button>
+    </div>
+
+    <div class="card">
+        <h2>Health Result</h2>
+        <p id="result">Result will appear here...</p>
+    </div>
+
+    <div class="card">
+        <h2>Suggested Medicine</h2>
+        <p id="medicine">Medicine will appear here...</p>
+    </div>
+
+    <div class="card">
+        <h2>Home Remedies</h2>
+        <p id="remedy">Remedies will appear here...</p>
+    </div>
+
+    <div class="card alert-card">
+        <h2>⚠ Doctor Warning</h2>
+        <p id="warning">Doctor warning will appear here...</p>
+    </div>
+
+</div>
+
+<footer>
+    <p>Hackathon Project • AI Healthcare Assistant</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
